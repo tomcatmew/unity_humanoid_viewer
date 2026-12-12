@@ -85,7 +85,7 @@ data/
     weapons/<Name>_Weapon.glb        the gun, its bones and textures/
     clips/Battle/*.uha, clips/Lobby/*.uha
     clips/Weapon/<Weapon>@<Clip>.uha weapon clip for the character clip of the same name
-  common/clips/*.uha                 clips on the game's shared body skeleton
+  common/clips/Common/*.uha          clips on the game's shared body skeleton
 ```
 
 - **Models** are the lobby models (the most detailed in the game, about 19k–31k triangles) with one skeleton
