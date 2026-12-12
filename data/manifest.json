@@ -1,0 +1,356 @@
+{
+	"format": 1,
+	"title": "Girls' Frontline: Fire Control",
+	"fps": 30,
+	"characters": [
+		{
+			"id": "AA-12",
+			"name": "AA-12",
+			"gameId": "sg_aa12",
+			"class": "SG",
+			"path": "characters/AA-12/",
+			"clips": 80
+		},
+		{
+			"id": "AK-12",
+			"name": "AK-12",
+			"gameId": "ar_ak12",
+			"class": "AR",
+			"path": "characters/AK-12/",
+			"clips": 84
+		},
+		{
+			"id": "M1891",
+			"name": "M1891",
+			"gameId": "sr_m1891",
+			"class": "SR",
+			"path": "characters/M1891/",
+			"clips": 73
+		},
+		{
+			"id": "MG4",
+			"name": "MG4",
+			"gameId": "mg_mg4",
+			"class": "MG",
+			"path": "characters/MG4/",
+			"clips": 75
+		},
+		{
+			"id": "MP7",
+			"name": "MP7",
+			"gameId": "smg_mp7",
+			"class": "SMG",
+			"path": "characters/MP7/",
+			"clips": 87
+		},
+		{
+			"id": "Nagant_M1895",
+			"name": "Nagant M1895",
+			"gameId": "hg_m1895",
+			"class": "HG",
+			"path": "characters/Nagant_M1895/",
+			"clips": 81
+		},
+		{
+			"id": "OTs-14",
+			"name": "OTs-14",
+			"gameId": "ar_ots14",
+			"class": "AR",
+			"path": "characters/OTs-14/",
+			"clips": 89
+		},
+		{
+			"id": "PA-15",
+			"name": "PA-15",
+			"gameId": "hg_pa15",
+			"class": "HG",
+			"path": "characters/PA-15/",
+			"clips": 75
+		},
+		{
+			"id": "PKP",
+			"name": "PKP",
+			"gameId": "mg_pkp",
+			"class": "MG",
+			"path": "characters/PKP/",
+			"clips": 82
+		},
+		{
+			"id": "SPAS-12",
+			"name": "SPAS-12",
+			"gameId": "sg_spas12",
+			"class": "SG",
+			"path": "characters/SPAS-12/",
+			"clips": 74
+		},
+		{
+			"id": "UMP9",
+			"name": "UMP9",
+			"gameId": "smg_ump9",
+			"class": "SMG",
+			"path": "characters/UMP9/",
+			"clips": 83
+		},
+		{
+			"id": "Vector",
+			"name": "Vector",
+			"gameId": "smg_vector",
+			"class": "SMG",
+			"path": "characters/Vector/",
+			"clips": 72
+		},
+		{
+			"id": "WA2000",
+			"name": "WA2000",
+			"gameId": "sr_wa2000",
+			"class": "SR",
+			"path": "characters/WA2000/",
+			"clips": 67
+		}
+	],
+	"shared": {
+		"id": "Common",
+		"name": "Shared",
+		"skeleton": "CommonBoneRoot",
+		"hipsHeight": 0.93228,
+		"path": "common/",
+		"clips": [
+			{
+				"name": "BodyDeath_B",
+				"group": "Common",
+				"file": "clips/Common/BodyDeath_B.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "BodyDeath_BL",
+				"group": "Common",
+				"file": "clips/Common/BodyDeath_BL.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "BodyDeath_BR",
+				"group": "Common",
+				"file": "clips/Common/BodyDeath_BR.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "BodyDeath_F",
+				"group": "Common",
+				"file": "clips/Common/BodyDeath_F.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "BodyDeath_FL",
+				"group": "Common",
+				"file": "clips/Common/BodyDeath_FL.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "BodyDeath_FR",
+				"group": "Common",
+				"file": "clips/Common/BodyDeath_FR.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "BodyDeath_L",
+				"group": "Common",
+				"file": "clips/Common/BodyDeath_L.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "BodyDeath_R",
+				"group": "Common",
+				"file": "clips/Common/BodyDeath_R.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "Emotions01",
+				"group": "Common",
+				"file": "clips/Common/Emotions01.uha",
+				"frames": 161,
+				"duration": 5.3333,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "Emotions02",
+				"group": "Common",
+				"file": "clips/Common/Emotions02.uha",
+				"frames": 96,
+				"duration": 3.1667,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "Emotions03",
+				"group": "Common",
+				"file": "clips/Common/Emotions03.uha",
+				"frames": 111,
+				"duration": 3.6667,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "Emotions04",
+				"group": "Common",
+				"file": "clips/Common/Emotions04.uha",
+				"frames": 161,
+				"duration": 5.3333,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "Emotions05",
+				"group": "Common",
+				"file": "clips/Common/Emotions05.uha",
+				"frames": 161,
+				"duration": 5.3333,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "Emotions06",
+				"group": "Common",
+				"file": "clips/Common/Emotions06.uha",
+				"frames": 91,
+				"duration": 3,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "HeadDeath_B",
+				"group": "Common",
+				"file": "clips/Common/HeadDeath_B.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "HeadDeath_BL",
+				"group": "Common",
+				"file": "clips/Common/HeadDeath_BL.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "HeadDeath_BR",
+				"group": "Common",
+				"file": "clips/Common/HeadDeath_BR.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "HeadDeath_F",
+				"group": "Common",
+				"file": "clips/Common/HeadDeath_F.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "HeadDeath_FL",
+				"group": "Common",
+				"file": "clips/Common/HeadDeath_FL.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "HeadDeath_FR",
+				"group": "Common",
+				"file": "clips/Common/HeadDeath_FR.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "HeadDeath_L",
+				"group": "Common",
+				"file": "clips/Common/HeadDeath_L.uha",
+				"frames": 61,
+				"duration": 2,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			},
+			{
+				"name": "HeadDeath_R",
+				"group": "Common",
+				"file": "clips/Common/HeadDeath_R.uha",
+				"frames": 44,
+				"duration": 1.4333,
+				"loop": false,
+				"face": false,
+				"skeleton": "CommonBoneRoot"
+			}
+		]
+	},
+	"skeletons": {
+		"AA-12": 0.94849,
+		"AK-12": 0.94849,
+		"M1891": 0.94849,
+		"MG4": 0.94849,
+		"MP7": 0.94849,
+		"Nagant_M1895": 0.94849,
+		"OTs-14": 0.94849,
+		"PA-15": 0.94849,
+		"PKP": 0.94849,
+		"SPAS-12": 0.94849,
+		"UMP9": 0.94849,
+		"Vector": 0.94849,
+		"WA2000": 0.94849,
+		"CommonBoneRoot": 0.93228
+	}
+}

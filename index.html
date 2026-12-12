@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Fire Control · Humanoid Animation Viewer</title>
+	<meta name="description" content="Browse the characters of Girls' Frontline: Fire Control and play their Unity FBX animations in the browser.">
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='7' r='4' fill='%23f2b35b'/%3E%3Cpath d='M16 12 L16 22 M8 15 L24 15 M16 22 L10 30 M16 22 L22 30' stroke='%23f2b35b' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+	<link rel="stylesheet" href="css/viewer.css">
+	<script type="importmap">
+		{
+			"imports": {
+				"three": "./vendor/three/build/three.module.js",
+				"three/addons/": "./vendor/three/examples/jsm/"
+			}
+		}
+	</script>
+	<script type="module" src="js/main.js"></script>
+</head>
+<body>
+	<div id="app">
+		<header id="topbar">
+			<button class="icon-button only-narrow" id="toggle-characters" title="Characters" aria-label="Show characters">
+				<svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+			</button>
+			<div class="brand">
+				<span class="brand-mark" aria-hidden="true"></span>
+				<div>
+					<h1>Humanoid Animation Viewer</h1>
+					<p id="collection-title">Girls' Frontline: Fire Control</p>
+				</div>
+			</div>
+			<div class="topbar-actions">
+				<button class="text-button" id="open-fbx" title="Open FBX model or animation files from your computer">Open FBX…</button>
+				<input type="file" id="fbx-input" accept=".fbx" multiple hidden>
+				<button class="icon-button" id="show-help" title="Help and keyboard shortcuts" aria-label="Help">
+					<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17.2v.3"/></svg>
+				</button>
+				<button class="icon-button only-narrow" id="toggle-clips" title="Animations" aria-label="Show animations">
+					<svg viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></svg>
+				</button>
+			</div>
+		</header>
+
+		<aside id="characters-panel" class="panel">
+			<div class="panel-head">
+				<h2>Characters</h2>
+				<span class="count" id="character-count"></span>
+			</div>
+			<ul id="character-list" class="list" role="listbox" aria-label="Characters"></ul>
+		</aside>
+
+		<main id="stage">
+			<canvas id="view"></canvas>
+			<div id="hud">
+				<div id="hud-character"></div>
+				<div id="hud-clip"></div>
+			</div>
+			<div id="camera-buttons" class="floating-group" role="group" aria-label="Camera">
+				<button data-view="full" title="Full body (1)">Full</button>
+				<button data-view="upper" title="Upper body (2)">Upper</button>
+				<button data-view="face" title="Face (3)">Face</button>
+				<button data-view="side" title="Side view (4)">Side</button>
+			</div>
+			<div id="view-options" class="floating-panel">
+				<button id="toggle-options" class="options-toggle" aria-expanded="false">View <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+				<div class="options-body" hidden>
+					<label><input type="checkbox" id="opt-weapon" checked> Weapon</label>
+					<label><input type="checkbox" id="opt-outline" checked> Outline</label>
+					<label><input type="checkbox" id="opt-face-shadow" checked> Face shadow</label>
+					<label><input type="checkbox" id="opt-blink" checked> Blink when the clip has no face animation</label>
+					<label><input type="checkbox" id="opt-skeleton"> Skeleton</label>
+					<label><input type="checkbox" id="opt-floor" checked> Floor</label>
+					<label><input type="checkbox" id="opt-turntable"> Turntable</label>
+					<label><input type="checkbox" id="opt-light-follow" checked> Light follows camera</label>
+					<label class="slider">Light angle <input type="range" id="opt-light-angle" min="-180" max="180" step="1" value="35"></label>
+					<label class="slider">Brightness <input type="range" id="opt-brightness" min="0.6" max="1.6" step="0.01" value="1"></label>
+				</div>
+			</div>
+			<div id="overlay" class="overlay">
+				<div class="spinner" aria-hidden="true"></div>
+				<p id="overlay-text">Loading…</p>
+			</div>
+			<div id="drop-hint" class="overlay drop" hidden>
+				<p>Drop FBX files to open them</p>
+			</div>
+			<div id="toast" role="status" aria-live="polite"></div>
+		</main>
+
+		<aside id="clips-panel" class="panel">
+			<div class="panel-head">
+				<h2>Animations</h2>
+				<span class="count" id="clip-count"></span>
+			</div>
+			<div class="clip-tools">
+				<input type="search" id="clip-search" placeholder="Filter animations" aria-label="Filter animations" autocomplete="off">
+				<label class="source-picker" title="Play another character's animations on this character (body only, retargeted)">
+					<span>From</span>
+					<select id="clip-source" aria-label="Animation source"></select>
+				</label>
+				<p id="retarget-note" class="note" hidden></p>
+			</div>
+			<div id="clip-list" class="list" role="listbox" aria-label="Animations"></div>
+		</aside>
+
+		<footer id="transport">
+			<div class="transport-buttons">
+				<button class="icon-button" id="prev-clip" title="Previous animation (↑)" aria-label="Previous animation"><svg viewBox="0 0 24 24"><path d="M6 5v14M18 5L9 12l9 7z"/></svg></button>
+				<button class="icon-button" id="step-back" title="Previous frame (←)" aria-label="Previous frame"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+				<button class="icon-button primary" id="play" title="Play / pause (Space)" aria-label="Play">
+					<svg class="icon-play" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></svg>
+					<svg class="icon-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg>
+				</button>
+				<button class="icon-button" id="step-forward" title="Next frame (→)" aria-label="Next frame"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+				<button class="icon-button" id="next-clip" title="Next animation (↓)" aria-label="Next animation"><svg viewBox="0 0 24 24"><path d="M18 5v14M6 5l9 7-9 7z"/></svg></button>
+			</div>
+			<div class="timeline">
+				<input type="range" id="timeline" min="0" max="1" step="0.001" value="0" aria-label="Animation time">
+				<div class="time-readout"><span id="frame-readout">–</span><span id="time-readout"></span></div>
+			</div>
+			<div class="transport-settings">
+				<label class="compact" title="Playback speed">
+					<span>Speed</span>
+					<select id="speed">
+						<option value="0.1">0.1×</option>
+						<option value="0.25">0.25×</option>
+						<option value="0.5">0.5×</option>
+						<option value="1" selected>1×</option>
+						<option value="1.5">1.5×</option>
+						<option value="2">2×</option>
+					</select>
+				</label>
+				<label class="toggle" title="Loop playback (L)"><input type="checkbox" id="loop" checked> Loop</label>
+			</div>
+		</footer>
+	</div>
+
+	<dialog id="help">
+		<form method="dialog">
+			<h2>Humanoid Animation Viewer</h2>
+			<p>Pick a character on the left and an animation on the right. Animations are the game's clips, converted
+				from the FBX files exported for Unity, played on the character's own skeleton.</p>
+			<h3>Keyboard</h3>
+			<dl class="keys">
+				<dt>Space</dt><dd>Play / pause</dd>
+				<dt>← →</dt><dd>Previous / next frame</dd>
+				<dt>↑ ↓</dt><dd>Previous / next animation</dd>
+				<dt>L</dt><dd>Loop on / off</dd>
+				<dt>1 2 3 4</dt><dd>Camera: full body, upper body, face, side</dd>
+				<dt>Drag</dt><dd>Orbit · right-drag or Shift-drag to pan · wheel to zoom</dd>
+			</dl>
+			<h3>Notes</h3>
+			<ul>
+				<li><b>From</b> plays another character's animations on the current one. Only the body (Bip001) bones and
+					facial curves are applied, with the hip height scaled; the game itself plays each character's own clips.</li>
+				<li><b>Shared</b> animations (death reactions, battle emotes) use the game's common body skeleton and are
+					applied the same way.</li>
+				<li>Weapon parts (magazine, bolt, slide) play the weapon clip that belongs to the character's animation.</li>
+				<li>Shading is an approximation of the game's toon shader; hair and cloth physics are not simulated.</li>
+				<li><b>Open FBX…</b> (or drag and drop) loads your own FBX models and animation files. Animations bind to
+					bones by name.</li>
+			</ul>
+			<p class="fineprint">Models and animations are Sunborn / MICA Team assets.</p>
+			<div class="dialog-actions"><button value="close" class="text-button">Close</button></div>
+		</form>
+	</dialog>
+</body>
+</html>

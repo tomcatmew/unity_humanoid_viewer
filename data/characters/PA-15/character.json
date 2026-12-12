@@ -1,0 +1,1098 @@
+{
+	"id": "PA-15",
+	"name": "PA-15",
+	"gameId": "hg_pa15",
+	"class": "HG",
+	"model": "model.glb",
+	"hipsHeight": 0.94849,
+	"bounds": {
+		"min": [
+			-0.5345,
+			0,
+			-0.1849
+		],
+		"max": [
+			0.5346,
+			1.6944,
+			0.1358
+		]
+	},
+	"materials": {
+		"HG_Pa15_F_faceuber": {
+			"kind": "face",
+			"map": "textures/HG_Pa15_F_001_d.webp",
+			"color": [
+				0.7843,
+				0.7843,
+				0.7843
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				1
+			],
+			"faceShadowMap": "textures/A_face_b_manual.webp"
+		},
+		"HG_Pa15_H_hairuber": {
+			"kind": "hair",
+			"map": "textures/HG_Pa15_H_001_d.webp",
+			"color": [
+				0.8868,
+				0.8868,
+				0.8868
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0.2,
+				0.2,
+				0.2,
+				1
+			]
+		},
+		"HG_Pa15_H_fringeuber": {
+			"kind": "hair",
+			"map": "textures/HG_Pa15_H_001_d.webp",
+			"color": [
+				0.8868,
+				0.8868,
+				0.8868
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0.2,
+				0.2,
+				0.2,
+				1
+			]
+		},
+		"B3_skinuber": {
+			"kind": "skin",
+			"map": "textures/B3_body_d.webp",
+			"color": [
+				0.7843,
+				0.7843,
+				0.7843
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0.1,
+				0.1,
+				0.1,
+				1
+			]
+		},
+		"HG_Pa15_C_Lobby_uber": {
+			"kind": "cloth",
+			"map": "textures/HG_Pa15_C_001_d.webp",
+			"color": [
+				0.8824,
+				0.8824,
+				0.8824
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0.1,
+				0.1,
+				0.1,
+				1
+			]
+		}
+	},
+	"weapons": [
+		{
+			"name": "PA-15_Weapon",
+			"model": "weapons/PA-15_Weapon.glb",
+			"socket": "Weapon_Socket_R",
+			"materials": {
+				"Pa15": {
+					"kind": "weapon",
+					"map": "weapons/textures/Pa15_d.webp",
+					"color": [
+						1,
+						1,
+						1
+					],
+					"outlineWidth": 0.75,
+					"outlineColor": [
+						0,
+						0,
+						0,
+						1
+					]
+				}
+			}
+		},
+		{
+			"name": "PA-15_Weapon_L",
+			"model": "weapons/PA-15_Weapon_L.glb",
+			"socket": "Weapon_Socket_L",
+			"materials": {
+				"Pa15": {
+					"kind": "weapon",
+					"map": "weapons/textures/Pa15_d.webp",
+					"color": [
+						1,
+						1,
+						1
+					],
+					"outlineWidth": 0.75,
+					"outlineColor": [
+						0,
+						0,
+						0,
+						1
+					]
+				}
+			}
+		}
+	],
+	"clips": [
+		{
+			"name": "Aim",
+			"group": "Battle",
+			"file": "clips/Battle/Aim.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Aim.uha"
+			}
+		},
+		{
+			"name": "Air",
+			"group": "Battle",
+			"file": "clips/Battle/Air.uha",
+			"frames": 81,
+			"duration": 2.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Air.uha"
+			}
+		},
+		{
+			"name": "Charge",
+			"group": "Battle",
+			"file": "clips/Battle/Charge.uha",
+			"frames": 15,
+			"duration": 0.4667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Charge.uha"
+			}
+		},
+		{
+			"name": "Dash",
+			"group": "Battle",
+			"file": "clips/Battle/Dash.uha",
+			"frames": 16,
+			"duration": 0.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Dash.uha"
+			}
+		},
+		{
+			"name": "Death",
+			"group": "Battle",
+			"file": "clips/Battle/Death.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Death.uha"
+			}
+		},
+		{
+			"name": "Fire_L",
+			"group": "Battle",
+			"file": "clips/Battle/Fire_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Fire_L.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Fire_L.uha"
+			}
+		},
+		{
+			"name": "Fire_R",
+			"group": "Battle",
+			"file": "clips/Battle/Fire_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Fire_R.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Fire_R.uha"
+			}
+		},
+		{
+			"name": "Idle",
+			"group": "Battle",
+			"file": "clips/Battle/Idle.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Idle.uha"
+			}
+		},
+		{
+			"name": "Jump_Sprint",
+			"group": "Battle",
+			"file": "clips/Battle/Jump_Sprint.uha",
+			"frames": 26,
+			"duration": 0.8333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Jump_Sprint.uha"
+			}
+		},
+		{
+			"name": "Jump_Start",
+			"group": "Battle",
+			"file": "clips/Battle/Jump_Start.uha",
+			"frames": 26,
+			"duration": 0.8333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Jump_Start.uha"
+			}
+		},
+		{
+			"name": "Land",
+			"group": "Battle",
+			"file": "clips/Battle/Land.uha",
+			"frames": 20,
+			"duration": 0.6333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land.uha"
+			}
+		},
+		{
+			"name": "Land_Low",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Low.uha",
+			"frames": 20,
+			"duration": 0.6333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Low.uha"
+			}
+		},
+		{
+			"name": "Land_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_B.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Sprint_B.uha"
+			}
+		},
+		{
+			"name": "Land_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_F.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Sprint_F.uha"
+			}
+		},
+		{
+			"name": "Land_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_L.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Sprint_L.uha"
+			}
+		},
+		{
+			"name": "Land_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_R.uha",
+			"frames": 51,
+			"duration": 1.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Sprint_R.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_B",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_B.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Walk_B.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_BL",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_BL.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Walk_BL.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_BR",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_BR.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Walk_BR.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_F",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_F.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Walk_F.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_FL",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_FL.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Walk_FL.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_FR",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_FR.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Walk_FR.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_L",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_L.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Walk_L.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_R",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_R.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Land_Walk_R.uha"
+			}
+		},
+		{
+			"name": "MoveOver",
+			"group": "Battle",
+			"file": "clips/Battle/MoveOver.uha",
+			"frames": 22,
+			"duration": 0.7,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@MoveOver.uha"
+			}
+		},
+		{
+			"name": "Reload",
+			"group": "Battle",
+			"file": "clips/Battle/Reload.uha",
+			"frames": 49,
+			"duration": 1.6,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Reload.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Reload.uha"
+			}
+		},
+		{
+			"name": "Reload_Fast",
+			"group": "Battle",
+			"file": "clips/Battle/Reload_Fast.uha",
+			"frames": 43,
+			"duration": 1.4,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Reload_Fast.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Reload_Fast.uha"
+			}
+		},
+		{
+			"name": "Rotate_Idle_AC",
+			"group": "Battle",
+			"file": "clips/Battle/Rotate_Idle_AC.uha",
+			"frames": 17,
+			"duration": 0.5333,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Rotate_Idle_AC.uha"
+			}
+		},
+		{
+			"name": "Rotate_Idle_C",
+			"group": "Battle",
+			"file": "clips/Battle/Rotate_Idle_C.uha",
+			"frames": 17,
+			"duration": 0.5333,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Rotate_Idle_C.uha"
+			}
+		},
+		{
+			"name": "Skill_Release_end",
+			"group": "Battle",
+			"file": "clips/Battle/Skill_Release_end.uha",
+			"frames": 31,
+			"duration": 1,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Skill_Release_end.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Skill_Release_end.uha"
+			}
+		},
+		{
+			"name": "Skill_Release_Loop",
+			"group": "Battle",
+			"file": "clips/Battle/Skill_Release_Loop.uha",
+			"frames": 181,
+			"duration": 6,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Skill_Release_Loop.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Skill_Release_Loop.uha"
+			}
+		},
+		{
+			"name": "Skill_Release_start",
+			"group": "Battle",
+			"file": "clips/Battle/Skill_Release_start.uha",
+			"frames": 23,
+			"duration": 0.7333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Skill_Release_start.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Skill_Release_start.uha"
+			}
+		},
+		{
+			"name": "Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_B.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_B.uha"
+			}
+		},
+		{
+			"name": "Sprint_B2F",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_B2F.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_B2F.uha"
+			}
+		},
+		{
+			"name": "Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_F.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_F.uha"
+			}
+		},
+		{
+			"name": "Sprint_F2B",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_F2B.uha",
+			"frames": 54,
+			"duration": 1.7667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_F2B.uha"
+			}
+		},
+		{
+			"name": "Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_L.uha"
+			}
+		},
+		{
+			"name": "Sprint_L2R",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_L2R.uha",
+			"frames": 57,
+			"duration": 1.8667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_L2R.uha"
+			}
+		},
+		{
+			"name": "Sprint_Pivot",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_Pivot.uha",
+			"frames": 25,
+			"duration": 0.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_Pivot.uha"
+			}
+		},
+		{
+			"name": "Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_R.uha"
+			}
+		},
+		{
+			"name": "Sprint_R2L",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_R2L.uha",
+			"frames": 53,
+			"duration": 1.7333,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Sprint_R2L.uha"
+			}
+		},
+		{
+			"name": "Start_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_B.uha",
+			"frames": 51,
+			"duration": 1.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Start_Sprint_B.uha"
+			}
+		},
+		{
+			"name": "Start_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_F.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Start_Sprint_F.uha"
+			}
+		},
+		{
+			"name": "Start_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_L.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Start_Sprint_L.uha"
+			}
+		},
+		{
+			"name": "Start_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_R.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Start_Sprint_R.uha"
+			}
+		},
+		{
+			"name": "Stop_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_B.uha",
+			"frames": 35,
+			"duration": 1.1333,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Stop_Sprint_B.uha"
+			}
+		},
+		{
+			"name": "Stop_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_F.uha",
+			"frames": 40,
+			"duration": 1.3,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Stop_Sprint_F.uha"
+			}
+		},
+		{
+			"name": "Stop_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_L.uha",
+			"frames": 46,
+			"duration": 1.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Stop_Sprint_L.uha"
+			}
+		},
+		{
+			"name": "Stop_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_R.uha",
+			"frames": 46,
+			"duration": 1.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Stop_Sprint_R.uha"
+			}
+		},
+		{
+			"name": "Walk_B",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_B.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_B.uha"
+			}
+		},
+		{
+			"name": "Walk_BL",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_BL.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_BL.uha"
+			}
+		},
+		{
+			"name": "Walk_BR",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_BR.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_BR.uha"
+			}
+		},
+		{
+			"name": "Walk_F",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_F.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_F.uha"
+			}
+		},
+		{
+			"name": "Walk_Fire",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_Fire.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_Fire.uha"
+			}
+		},
+		{
+			"name": "Walk_Fire_L",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_Fire_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Walk_Fire_L.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_Fire_L.uha"
+			}
+		},
+		{
+			"name": "Walk_Fire_Loop",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_Fire_Loop.uha",
+			"frames": 192,
+			"duration": 6.3667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_Fire_Loop.uha"
+			}
+		},
+		{
+			"name": "Walk_Fire_R",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_Fire_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon": "clips/Weapon/PA-15_Weapon@Walk_Fire_R.uha",
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_Fire_R.uha"
+			}
+		},
+		{
+			"name": "Walk_FL",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_FL.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_FL.uha"
+			}
+		},
+		{
+			"name": "Walk_FR",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_FR.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_FR.uha"
+			}
+		},
+		{
+			"name": "Walk_L",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_L.uha"
+			}
+		},
+		{
+			"name": "Walk_Pivot",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_Pivot.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_Pivot.uha"
+			}
+		},
+		{
+			"name": "Walk_R",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "PA-15",
+			"weapons": {
+				"PA-15_Weapon_L": "clips/Weapon/PA-15_Weapon_L@Walk_R.uha"
+			}
+		},
+		{
+			"name": "Lobby_Emotions01",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions01.uha",
+			"frames": 161,
+			"duration": 5.3333,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Emotions02",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions02.uha",
+			"frames": 96,
+			"duration": 3.1667,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Emotions03",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions03.uha",
+			"frames": 111,
+			"duration": 3.6667,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Emotions04",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions04.uha",
+			"frames": 159,
+			"duration": 5.2667,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Emotions05",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions05.uha",
+			"frames": 161,
+			"duration": 5.3333,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Emotions06",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions06.uha",
+			"frames": 91,
+			"duration": 3,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Aim",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Aim.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Fire",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Fire.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Idle_01",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Idle_01.uha",
+			"frames": 139,
+			"duration": 4.6,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Move",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Move.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Pose_Idle",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Pose_Idle.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Pose_Idle02",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Pose_Idle02.uha",
+			"frames": 121,
+			"duration": 4,
+			"loop": true,
+			"face": true,
+			"skeleton": "PA-15"
+		},
+		{
+			"name": "Lobby_Timeline",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Timeline.uha",
+			"frames": 211,
+			"duration": 7,
+			"loop": false,
+			"face": true,
+			"skeleton": "PA-15"
+		}
+	]
+}

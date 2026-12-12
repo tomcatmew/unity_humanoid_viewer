@@ -1,0 +1,15 @@
+{
+  "name": "unity_humanoid_viewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web viewer for Unity humanoid FBX characters and animations: pick a character, pick an animation, watch it play.",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "build-data": "node tools/build-data.mjs",
+    "vendor": "node tools/vendor.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "three": "^0.187.0"
+  }
+}

@@ -1,0 +1,3 @@
+node_modules/
+# build cache of tools/build-data.mjs
+data/**/.model-info.json

@@ -1,0 +1,1024 @@
+{
+	"id": "MP7",
+	"name": "MP7",
+	"gameId": "smg_mp7",
+	"class": "SMG",
+	"model": "model.glb",
+	"hipsHeight": 0.94849,
+	"bounds": {
+		"min": [
+			-0.5344,
+			-0.0002,
+			-0.203
+		],
+		"max": [
+			0.5344,
+			1.6589,
+			0.1623
+		]
+	},
+	"materials": {
+		"SMG_Mp7_F_faceuber": {
+			"kind": "face",
+			"map": "textures/SMG_Mp7_F_001_d.webp",
+			"color": [
+				0.7843,
+				0.7843,
+				0.7843
+			],
+			"outlineWidth": 2,
+			"outlineColor": [
+				0.0755,
+				0.0737,
+				0.0739,
+				1
+			],
+			"faceShadowMap": "textures/A_face_b_manual.webp"
+		},
+		"SMG_Mp7_H_fringeuber": {
+			"kind": "hair",
+			"map": "textures/SMG_Mp7_H_001_d.webp",
+			"color": [
+				0.8627,
+				0.8627,
+				0.8627
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				1
+			]
+		},
+		"SMG_Mp7_H_hairuber": {
+			"kind": "hair",
+			"map": "textures/SMG_Mp7_H_001_d.webp",
+			"color": [
+				0.8627,
+				0.8627,
+				0.8627
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				1
+			]
+		},
+		"SMG_Mp7_C_Lobby_uber": {
+			"kind": "cloth",
+			"map": "textures/SMG_Mp7_C_001_d.webp",
+			"color": [
+				0.92,
+				0.92,
+				0.92
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				1
+			]
+		},
+		"B_skinuber": {
+			"kind": "skin",
+			"map": "textures/B_body_d.webp",
+			"color": [
+				0.7843,
+				0.7843,
+				0.7843
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0.1,
+				0.1,
+				0.1,
+				1
+			]
+		}
+	},
+	"weapons": [
+		{
+			"name": "MP7_Weapon",
+			"model": "weapons/MP7_Weapon.glb",
+			"socket": "Weapon_Socket_R",
+			"materials": {
+				"Mp7": {
+					"kind": "weapon",
+					"map": "weapons/textures/Mp7_d.webp",
+					"color": [
+						1,
+						1,
+						1
+					],
+					"outlineWidth": 0.75,
+					"outlineColor": [
+						0,
+						0,
+						0,
+						1
+					]
+				}
+			}
+		}
+	],
+	"clips": [
+		{
+			"name": "Aim",
+			"group": "Battle",
+			"file": "clips/Battle/Aim.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Air",
+			"group": "Battle",
+			"file": "clips/Battle/Air.uha",
+			"frames": 81,
+			"duration": 2.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Charge",
+			"group": "Battle",
+			"file": "clips/Battle/Charge.uha",
+			"frames": 15,
+			"duration": 0.4667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Dash",
+			"group": "Battle",
+			"file": "clips/Battle/Dash.uha",
+			"frames": 19,
+			"duration": 0.6,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Death",
+			"group": "Battle",
+			"file": "clips/Battle/Death.uha",
+			"frames": 51,
+			"duration": 1.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Fire",
+			"group": "Battle",
+			"file": "clips/Battle/Fire.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Fire_Loop",
+			"group": "Battle",
+			"file": "clips/Battle/Fire_Loop.uha",
+			"frames": 121,
+			"duration": 4,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Fire_Loop_Walk",
+			"group": "Battle",
+			"file": "clips/Battle/Fire_Loop_Walk.uha",
+			"frames": 121,
+			"duration": 4,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Fire_Walk",
+			"group": "Battle",
+			"file": "clips/Battle/Fire_Walk.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Idle",
+			"group": "Battle",
+			"file": "clips/Battle/Idle.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Jump",
+			"group": "Battle",
+			"file": "clips/Battle/Jump.uha",
+			"frames": 38,
+			"duration": 1.2333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Jump_Sprint",
+			"group": "Battle",
+			"file": "clips/Battle/Jump_Sprint.uha",
+			"frames": 26,
+			"duration": 0.8333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Jump_Start",
+			"group": "Battle",
+			"file": "clips/Battle/Jump_Start.uha",
+			"frames": 26,
+			"duration": 0.8333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land",
+			"group": "Battle",
+			"file": "clips/Battle/Land.uha",
+			"frames": 20,
+			"duration": 0.6333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Low",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Low.uha",
+			"frames": 20,
+			"duration": 0.6333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_B.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_F.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_L.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_R.uha",
+			"frames": 51,
+			"duration": 1.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Walk_B",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_B.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Walk_BL",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_BL.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Walk_BR",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_BR.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Walk_F",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_F.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Walk_FL",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_FL.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Walk_FR",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_FR.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Walk_L",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_L.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Land_Walk_R",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_R.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Reload",
+			"group": "Battle",
+			"file": "clips/Battle/Reload.uha",
+			"frames": 40,
+			"duration": 1.3,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7",
+			"weapons": {
+				"MP7_Weapon": "clips/Weapon/MP7_Weapon@Reload.uha"
+			}
+		},
+		{
+			"name": "Reload_Fast",
+			"group": "Battle",
+			"file": "clips/Battle/Reload_Fast.uha",
+			"frames": 27,
+			"duration": 0.8667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7",
+			"weapons": {
+				"MP7_Weapon": "clips/Weapon/MP7_Weapon@Reload_Fast.uha"
+			}
+		},
+		{
+			"name": "Rotate_Idle_AC",
+			"group": "Battle",
+			"file": "clips/Battle/Rotate_Idle_AC.uha",
+			"frames": 17,
+			"duration": 0.5333,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Rotate_Idle_C",
+			"group": "Battle",
+			"file": "clips/Battle/Rotate_Idle_C.uha",
+			"frames": 17,
+			"duration": 0.5333,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sidle",
+			"group": "Battle",
+			"file": "clips/Battle/Sidle.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7",
+			"weapons": {
+				"MP7_Weapon": "clips/Weapon/MP7_Weapon@Sidle.uha"
+			}
+		},
+		{
+			"name": "Sidle_Fire",
+			"group": "Battle",
+			"file": "clips/Battle/Sidle_Fire.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7",
+			"weapons": {
+				"MP7_Weapon": "clips/Weapon/MP7_Weapon@Sidle_Fire.uha"
+			}
+		},
+		{
+			"name": "Sidle_FireLoop",
+			"group": "Battle",
+			"file": "clips/Battle/Sidle_FireLoop.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7",
+			"weapons": {
+				"MP7_Weapon": "clips/Weapon/MP7_Weapon@Sidle_FireLoop.uha"
+			}
+		},
+		{
+			"name": "Sidle_Reload",
+			"group": "Battle",
+			"file": "clips/Battle/Sidle_Reload.uha",
+			"frames": 46,
+			"duration": 1.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7",
+			"weapons": {
+				"MP7_Weapon": "clips/Weapon/MP7_Weapon@Sidle_Reload.uha"
+			}
+		},
+		{
+			"name": "Sidle_Reload_Fast",
+			"group": "Battle",
+			"file": "clips/Battle/Sidle_Reload_Fast.uha",
+			"frames": 42,
+			"duration": 1.3667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7",
+			"weapons": {
+				"MP7_Weapon": "clips/Weapon/MP7_Weapon@Sidle_Reload_Fast.uha"
+			}
+		},
+		{
+			"name": "SidleWalk_B",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_B.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "SidleWalk_BL",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_BL.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "SidleWalk_BR",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_BR.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "SidleWalk_F",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_F.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "SidleWalk_FL",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_FL.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "SidleWalk_FR",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_FR.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "SidleWalk_L",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "SidleWalk_Pivot",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_Pivot.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "SidleWalk_R",
+			"group": "Battle",
+			"file": "clips/Battle/SidleWalk_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Skill_Release",
+			"group": "Battle",
+			"file": "clips/Battle/Skill_Release.uha",
+			"frames": 31,
+			"duration": 1,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_B.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_B2F",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_B2F.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_F.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_F2B",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_F2B.uha",
+			"frames": 54,
+			"duration": 1.7667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_L2R",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_L2R.uha",
+			"frames": 57,
+			"duration": 1.8667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_Pivot",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_Pivot.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Sprint_R2L",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_R2L.uha",
+			"frames": 53,
+			"duration": 1.7333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Start_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_B.uha",
+			"frames": 51,
+			"duration": 1.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Start_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_F.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Start_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_L.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Start_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_R.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Stop_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_B.uha",
+			"frames": 35,
+			"duration": 1.1333,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Stop_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_F.uha",
+			"frames": 40,
+			"duration": 1.3,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Stop_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_L.uha",
+			"frames": 46,
+			"duration": 1.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Stop_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_R.uha",
+			"frames": 46,
+			"duration": 1.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Switch",
+			"group": "Battle",
+			"file": "clips/Battle/Switch.uha",
+			"frames": 22,
+			"duration": 0.7,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_B",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_B.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_BL",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_BL.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_BR",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_BR.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_F",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_F.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_FL",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_FL.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_FR",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_FR.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_L",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_Pivot",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_Pivot.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Walk_R",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Emotions01",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions01.uha",
+			"frames": 161,
+			"duration": 5.3333,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Emotions02",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions02.uha",
+			"frames": 96,
+			"duration": 3.1667,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Emotions03",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions03.uha",
+			"frames": 111,
+			"duration": 3.6667,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Emotions04",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions04.uha",
+			"frames": 159,
+			"duration": 5.2667,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Emotions05",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions05.uha",
+			"frames": 161,
+			"duration": 5.3333,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Emotions06",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions06.uha",
+			"frames": 91,
+			"duration": 3,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Aim",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Aim.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Fire",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Fire.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Idle_01",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Idle_01.uha",
+			"frames": 184,
+			"duration": 6.1,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Move",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Move.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": true,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Pose_Idle",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Pose_Idle.uha",
+			"frames": 121,
+			"duration": 4,
+			"loop": true,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Pose_Idle02",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Pose_Idle02.uha",
+			"frames": 121,
+			"duration": 4,
+			"loop": true,
+			"face": true,
+			"skeleton": "MP7"
+		},
+		{
+			"name": "Lobby_Reload",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Reload.uha",
+			"frames": 46,
+			"duration": 1.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "MP7",
+			"weapons": {
+				"MP7_Weapon": "clips/Weapon/MP7_Weapon@Lobby_Reload.uha"
+			}
+		},
+		{
+			"name": "Lobby_Timeline",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Timeline.uha",
+			"frames": 224,
+			"duration": 7.4333,
+			"loop": false,
+			"face": true,
+			"skeleton": "MP7"
+		}
+	]
+}

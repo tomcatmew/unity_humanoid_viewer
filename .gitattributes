@@ -1,0 +1,10 @@
+# Text files are stored with LF line endings.
+* text=auto eol=lf
+
+# Binary data formats: never convert line endings in them.
+*.uha binary
+*.glb binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.fbx binary

@@ -1,0 +1,1059 @@
+{
+	"id": "Vector",
+	"name": "Vector",
+	"gameId": "smg_vector",
+	"class": "SMG",
+	"model": "model.glb",
+	"hipsHeight": 0.94849,
+	"bounds": {
+		"min": [
+			-0.5339,
+			0,
+			-0.1718
+		],
+		"max": [
+			0.5339,
+			1.6099,
+			0.1181
+		]
+	},
+	"materials": {
+		"SMG_Vector_F_faceuber": {
+			"kind": "face",
+			"map": "textures/SMG_Victor_001_F_d.webp",
+			"color": [
+				0.7843,
+				0.7843,
+				0.7843
+			],
+			"outlineWidth": 2,
+			"outlineColor": [
+				0.1,
+				0.1,
+				0.1,
+				1
+			],
+			"faceShadowMap": "textures/A_face_b_manual.webp"
+		},
+		"SMG_Vector_H_hairuber": {
+			"kind": "hair",
+			"map": "textures/SMG_Victor_001_H_d.webp",
+			"color": [
+				0.88,
+				0.8685,
+				0.857
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				1
+			]
+		},
+		"SMG_Vector_H_fringeuber": {
+			"kind": "hair",
+			"map": "textures/SMG_Victor_001_H_d.webp",
+			"color": [
+				0.88,
+				0.8647,
+				0.8532
+			],
+			"outlineWidth": 3.08,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				1
+			]
+		},
+		"SMG_Vector_C_01_Lobby_uber": {
+			"kind": "cloth",
+			"map": "textures/SMG_Victor_C_01_d.webp",
+			"color": [
+				0.88,
+				0.88,
+				0.88
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				0.502
+			]
+		},
+		"B_skinuber": {
+			"kind": "skin",
+			"map": "textures/B_body_d.webp",
+			"color": [
+				0.7843,
+				0.7843,
+				0.7843
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0.1,
+				0.1,
+				0.1,
+				1
+			]
+		},
+		"SMG_Vector_C_02_Lobby_uber": {
+			"kind": "cloth",
+			"map": "textures/SMG_Victor_C_02_d.webp",
+			"color": [
+				0.8679,
+				0.8679,
+				0.8679
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				0.502
+			]
+		},
+		"SMG_Vector_C_03_Lobby_stockinguber": {
+			"kind": "stocking",
+			"map": "textures/SMG_Victor_C_02_d.webp",
+			"color": [
+				0.8679,
+				0.8679,
+				0.8679
+			],
+			"outlineWidth": 3,
+			"outlineColor": [
+				0,
+				0,
+				0,
+				0.502
+			]
+		}
+	},
+	"weapons": [
+		{
+			"name": "Vector_Weapon",
+			"model": "weapons/Vector_Weapon.glb",
+			"socket": "Weapon_Socket_R",
+			"materials": {
+				"Vector": {
+					"kind": "weapon",
+					"map": "weapons/textures/Vector_d.webp",
+					"color": [
+						0.5882,
+						0.5882,
+						0.5882
+					],
+					"outlineWidth": 3,
+					"outlineColor": [
+						0,
+						0,
+						0,
+						1
+					]
+				}
+			}
+		}
+	],
+	"clips": [
+		{
+			"name": "Aim",
+			"group": "Battle",
+			"file": "clips/Battle/Aim.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Aim.uha"
+			}
+		},
+		{
+			"name": "Air",
+			"group": "Battle",
+			"file": "clips/Battle/Air.uha",
+			"frames": 81,
+			"duration": 2.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Air.uha"
+			}
+		},
+		{
+			"name": "Charge",
+			"group": "Battle",
+			"file": "clips/Battle/Charge.uha",
+			"frames": 15,
+			"duration": 0.4667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Charge.uha"
+			}
+		},
+		{
+			"name": "Dash",
+			"group": "Battle",
+			"file": "clips/Battle/Dash.uha",
+			"frames": 16,
+			"duration": 0.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Dash.uha"
+			}
+		},
+		{
+			"name": "Death",
+			"group": "Battle",
+			"file": "clips/Battle/Death.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Death.uha"
+			}
+		},
+		{
+			"name": "Fire",
+			"group": "Battle",
+			"file": "clips/Battle/Fire.uha",
+			"frames": 16,
+			"duration": 0.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Fire.uha"
+			}
+		},
+		{
+			"name": "Fire_Walk",
+			"group": "Battle",
+			"file": "clips/Battle/Fire_Walk.uha",
+			"frames": 16,
+			"duration": 0.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Fire_Walk.uha"
+			}
+		},
+		{
+			"name": "FireLoop",
+			"group": "Battle",
+			"file": "clips/Battle/FireLoop.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@FireLoop.uha"
+			}
+		},
+		{
+			"name": "FireLoop_Walk",
+			"group": "Battle",
+			"file": "clips/Battle/FireLoop_Walk.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@FireLoop_Walk.uha"
+			}
+		},
+		{
+			"name": "Idle",
+			"group": "Battle",
+			"file": "clips/Battle/Idle.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Idle.uha"
+			}
+		},
+		{
+			"name": "Jump_Sprint",
+			"group": "Battle",
+			"file": "clips/Battle/Jump_Sprint.uha",
+			"frames": 26,
+			"duration": 0.8333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Jump_Sprint.uha"
+			}
+		},
+		{
+			"name": "Jump_Start",
+			"group": "Battle",
+			"file": "clips/Battle/Jump_Start.uha",
+			"frames": 26,
+			"duration": 0.8333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Jump_Start.uha"
+			}
+		},
+		{
+			"name": "Land",
+			"group": "Battle",
+			"file": "clips/Battle/Land.uha",
+			"frames": 20,
+			"duration": 0.6333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land.uha"
+			}
+		},
+		{
+			"name": "Land_Low",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Low.uha",
+			"frames": 20,
+			"duration": 0.6333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Low.uha"
+			}
+		},
+		{
+			"name": "Land_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_B.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Sprint_B.uha"
+			}
+		},
+		{
+			"name": "Land_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_F.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Sprint_F.uha"
+			}
+		},
+		{
+			"name": "Land_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_L.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Sprint_L.uha"
+			}
+		},
+		{
+			"name": "Land_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Sprint_R.uha",
+			"frames": 51,
+			"duration": 1.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Sprint_R.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_B",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_B.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Walk_B.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_BL",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_BL.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Walk_BL.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_BR",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_BR.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Walk_BR.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_F",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_F.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Walk_F.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_FL",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_FL.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Walk_FL.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_FR",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_FR.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Walk_FR.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_L",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_L.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Walk_L.uha"
+			}
+		},
+		{
+			"name": "Land_Walk_R",
+			"group": "Battle",
+			"file": "clips/Battle/Land_Walk_R.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Land_Walk_R.uha"
+			}
+		},
+		{
+			"name": "MoveOver",
+			"group": "Battle",
+			"file": "clips/Battle/MoveOver.uha",
+			"frames": 22,
+			"duration": 0.7,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@MoveOver.uha"
+			}
+		},
+		{
+			"name": "Reload",
+			"group": "Battle",
+			"file": "clips/Battle/Reload.uha",
+			"frames": 37,
+			"duration": 1.2,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Reload.uha"
+			}
+		},
+		{
+			"name": "Reload_Fast",
+			"group": "Battle",
+			"file": "clips/Battle/Reload_Fast.uha",
+			"frames": 28,
+			"duration": 0.9,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Reload_Fast.uha"
+			}
+		},
+		{
+			"name": "Rotate_Idle_AC",
+			"group": "Battle",
+			"file": "clips/Battle/Rotate_Idle_AC.uha",
+			"frames": 17,
+			"duration": 0.5333,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Rotate_Idle_AC.uha"
+			}
+		},
+		{
+			"name": "Rotate_Idle_C",
+			"group": "Battle",
+			"file": "clips/Battle/Rotate_Idle_C.uha",
+			"frames": 17,
+			"duration": 0.5333,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Rotate_Idle_C.uha"
+			}
+		},
+		{
+			"name": "Skill_Release",
+			"group": "Battle",
+			"file": "clips/Battle/Skill_Release.uha",
+			"frames": 19,
+			"duration": 0.6,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Skill_Release.uha"
+			}
+		},
+		{
+			"name": "Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_B.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_B.uha"
+			}
+		},
+		{
+			"name": "Sprint_B2F",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_B2F.uha",
+			"frames": 35,
+			"duration": 1.1333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_B2F.uha"
+			}
+		},
+		{
+			"name": "Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_F.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_F.uha"
+			}
+		},
+		{
+			"name": "Sprint_F2B",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_F2B.uha",
+			"frames": 54,
+			"duration": 1.7667,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_F2B.uha"
+			}
+		},
+		{
+			"name": "Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_L.uha"
+			}
+		},
+		{
+			"name": "Sprint_L2R",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_L2R.uha",
+			"frames": 57,
+			"duration": 1.8667,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_L2R.uha"
+			}
+		},
+		{
+			"name": "Sprint_Pivot",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_Pivot.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_Pivot.uha"
+			}
+		},
+		{
+			"name": "Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_R.uha"
+			}
+		},
+		{
+			"name": "Sprint_R2L",
+			"group": "Battle",
+			"file": "clips/Battle/Sprint_R2L.uha",
+			"frames": 53,
+			"duration": 1.7333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Sprint_R2L.uha"
+			}
+		},
+		{
+			"name": "Start_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_B.uha",
+			"frames": 51,
+			"duration": 1.6667,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Start_Sprint_B.uha"
+			}
+		},
+		{
+			"name": "Start_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_F.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Start_Sprint_F.uha"
+			}
+		},
+		{
+			"name": "Start_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_L.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Start_Sprint_L.uha"
+			}
+		},
+		{
+			"name": "Start_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Start_Sprint_R.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Start_Sprint_R.uha"
+			}
+		},
+		{
+			"name": "Stop_Sprint_B",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_B.uha",
+			"frames": 35,
+			"duration": 1.1333,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Stop_Sprint_B.uha"
+			}
+		},
+		{
+			"name": "Stop_Sprint_F",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_F.uha",
+			"frames": 40,
+			"duration": 1.3,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Stop_Sprint_F.uha"
+			}
+		},
+		{
+			"name": "Stop_Sprint_L",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_L.uha",
+			"frames": 46,
+			"duration": 1.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Stop_Sprint_L.uha"
+			}
+		},
+		{
+			"name": "Stop_Sprint_R",
+			"group": "Battle",
+			"file": "clips/Battle/Stop_Sprint_R.uha",
+			"frames": 46,
+			"duration": 1.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Stop_Sprint_R.uha"
+			}
+		},
+		{
+			"name": "Walk_B",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_B.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_B.uha"
+			}
+		},
+		{
+			"name": "Walk_BL",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_BL.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_BL.uha"
+			}
+		},
+		{
+			"name": "Walk_BR",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_BR.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_BR.uha"
+			}
+		},
+		{
+			"name": "Walk_F",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_F.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_F.uha"
+			}
+		},
+		{
+			"name": "Walk_FL",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_FL.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_FL.uha"
+			}
+		},
+		{
+			"name": "Walk_FR",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_FR.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_FR.uha"
+			}
+		},
+		{
+			"name": "Walk_L",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_L.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_L.uha"
+			}
+		},
+		{
+			"name": "Walk_Pivot",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_Pivot.uha",
+			"frames": 25,
+			"duration": 0.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_Pivot.uha"
+			}
+		},
+		{
+			"name": "Walk_R",
+			"group": "Battle",
+			"file": "clips/Battle/Walk_R.uha",
+			"frames": 21,
+			"duration": 0.6667,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Walk_R.uha"
+			}
+		},
+		{
+			"name": "Lobby_Emotions01",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions01.uha",
+			"frames": 161,
+			"duration": 5.3333,
+			"loop": false,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Emotions02",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions02.uha",
+			"frames": 96,
+			"duration": 3.1667,
+			"loop": false,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Emotions03",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions03.uha",
+			"frames": 111,
+			"duration": 3.6667,
+			"loop": false,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Emotions04",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions04.uha",
+			"frames": 159,
+			"duration": 5.2667,
+			"loop": false,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Emotions05",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions05.uha",
+			"frames": 161,
+			"duration": 5.3333,
+			"loop": false,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Emotions06",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Emotions06.uha",
+			"frames": 91,
+			"duration": 3,
+			"loop": false,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Aim",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Aim.uha",
+			"frames": 61,
+			"duration": 2,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Fire",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Fire.uha",
+			"frames": 16,
+			"duration": 0.5,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Idle_01",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Idle_01.uha",
+			"frames": 286,
+			"duration": 9.5,
+			"loop": false,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Move",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Move.uha",
+			"frames": 41,
+			"duration": 1.3333,
+			"loop": true,
+			"face": false,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Pose_Idle",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Pose_Idle.uha",
+			"frames": 121,
+			"duration": 4,
+			"loop": true,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Pose_Idle02",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Pose_Idle02.uha",
+			"frames": 121,
+			"duration": 4,
+			"loop": true,
+			"face": true,
+			"skeleton": "Vector"
+		},
+		{
+			"name": "Lobby_Reload",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Reload.uha",
+			"frames": 55,
+			"duration": 1.8,
+			"loop": false,
+			"face": false,
+			"skeleton": "Vector",
+			"weapons": {
+				"Vector_Weapon": "clips/Weapon/Vector_Weapon@Lobby_Reload.uha"
+			}
+		},
+		{
+			"name": "Lobby_Timeline",
+			"group": "Lobby",
+			"file": "clips/Lobby/Lobby_Timeline.uha",
+			"frames": 301,
+			"duration": 10,
+			"loop": false,
+			"face": true,
+			"skeleton": "Vector"
+		}
+	]
+}
